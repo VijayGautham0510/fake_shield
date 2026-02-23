@@ -1,0 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+#deepfake-shield-overlay {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  width: 280px;
+  background: rgba(15, 23, 42, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  padding: 16px;
+  color: #f8fafc;
+  font-family: 'Inter', -apple-system, sans-serif;
+  z-index: 999999;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.5), 0 8px 10px -6px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.dfs-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  margin-bottom: 12px;
+  color: #94a3b8;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.dfs-score-container {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.dfs-score {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.dfs-score.real { color: #4ade80; }
+.dfs-score.sus { color: #facc15; }
+.dfs-score.fake { color: #f87171; text-shadow: 0 0 15px rgba(248, 113, 113, 0.5); }
+
+.dfs-prob {
+  font-size: 13px;
+  color: #cbd5e1;
+}
+
+.dfs-bar-track {
+  width: 100%;
+  height: 6px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 999px;
+  overflow: hidden;
+  margin-top: 4px;
+}
+
+.dfs-bar-fill {
+  height: 100%;
+  width: 0%;
+  background: #22c55e;
+  border-radius: 999px;
+  transition: width 0.3s ease, background-color 0.3s ease;
+}

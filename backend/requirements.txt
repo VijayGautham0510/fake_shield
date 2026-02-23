@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+websockets
+python-multipart
+opencv-python-headless
+torch
+torchvision
+pydantic

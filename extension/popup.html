@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Deepfake Shield</title>
+  <style>
+    body { width: 250px; font-family: 'Inter', sans-serif; padding: 15px; margin: 0; background: #121212; color: #fff; }
+    h2 { margin-top: 0; font-size: 16px; font-weight: 600; display: flex; align-items: center; gap: 8px; }
+    .status { margin: 15px 0; font-size: 14px; padding: 10px; border-radius: 8px; background: #1e1e1e; border: 1px solid #333; }
+    .status.active { border-color: #22c55e; color: #22c55e; }
+    .status.inactive { border-color: #ef4444; color: #ef4444; }
+    .btn { background: #3b82f6; color: white; border: none; padding: 10px; width: 100%; border-radius: 6px; cursor: pointer; font-weight: 600; transition: background 0.2s;}
+    .btn:hover { background: #2563eb; }
+    .dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; background: #ef4444; }
+    .active .dot { background: #22c55e; box-shadow: 0 0 8px #22c55e; }
+  </style>
+</head>
+<body>
+  <h2>Deepfake Shield</h2>
+  <div class="status inactive" id="statusBox">
+    <span class="dot" id="dot"></span>
+    <span id="statusText">Disconnected</span>
+  </div>
+  <button class="btn" id="toggleBtn">Connect Shield</button>
+  <script src="popup.js"></script>
+</body>
+</html>
